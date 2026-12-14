@@ -1,0 +1,7 @@
+# Structural fidelity review
+
+Source: Foothills PT, desktop1440×1000 and mobile390×844. Full original desktop and mobile captures were visually inspected; original right drawer was measured after excluding an accidental footer-navigation capture. New section captures and browser-review.json are under research/fisioterapier-varese/review.
+
+Preserved: nonsticky overlapping pill header, 90% container, hero300/350 top padding,150/50 bottom padding,59.2/40 heading hierarchy,100px section padding,500px photographic cards,20px radii/insets/gaps, three-column card grids,50/50 practitioner split,60/40 social split, full-bleed overlay bands and right90vw drawer. Measured source menu300ms ease, opacity/translateX, Escape behavior preserved. New fonts/palette come from the mandatory actual query.
+
+Initial direct comparison: hero desktop741.19px versus source738.58px; intro899.98 versus890.38; contact991.98 versus999.38 before final typography refinement. Source and new structures are traceable, but are not claimed pixel-identical: mandatory font differences change line wrapping. Four contact cards describe one practice. Factual perspectives are shorter than source long patient reviews. Four care topics replace nine unsupported source programs. Partnerships/carousel, recruiting, charity and patient outcome claims are omitted/replaced with confirmed information. Native video player needs a taller band than the source phone screenshot. Footer includes proposal/media disclosure. All exceptions are also in section-plan.json.

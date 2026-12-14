@@ -115,7 +115,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Hero photograph and two-line desktop title",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "introduction",
@@ -227,7 +229,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "IntroductionCards",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "mission",
@@ -339,7 +343,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Mission photographic band, factual contact callout",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "locations",
@@ -451,7 +457,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Four contact channels for one verified practice",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "reviews",
@@ -563,7 +571,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Three attributed professional perspectives, no patient claims",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "community",
@@ -675,7 +685,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Practitioner introduction, illustrative hands crop",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "services",
@@ -787,7 +799,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Four verified care topics, source three-column card geometry",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "social",
@@ -899,7 +913,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Official native video requested explicitly by visitor",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "deeper",
@@ -1011,7 +1027,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Three practical information cards",
+      "cms_source": "apps/web/content/it-IT/site.json"
     },
     {
       "id": "footer",
@@ -1123,7 +1141,9 @@
         "research/reference-engineering/foothills-pt-20261214/evidence/desktop-full.png",
         "research/reference-engineering/foothills-pt-20261214/evidence/mobile-full.png"
       ],
-      "coverage": "verified default structure and crop in two viewports; business content adaptations separate"
+      "coverage": "verified default structure and crop in two viewports; business content adaptations separate",
+      "implemented_component": "Proposed typographic wordmark and public contacts",
+      "cms_source": "apps/web/content/it-IT/site.json"
     }
   ],
   "adaptations": [
@@ -1140,5 +1160,17 @@
     "source_post": "https://www.instagram.com/fisioterapier/reel/DgX7pTvxI1D/",
     "usage": "Official platform player only; no downloaded video deployed.",
     "verification": "research/fisioterapier-varese/sources/official-iframe-verification.json"
-  }
+  },
+  "implementation_exceptions": [
+    "One practice only: four location slots become four contact channels, not fake branches.",
+    "Three attributed ideas replace long patient reviews, stars and rating counts; shorter factual copy reduces band height.",
+    "Only four verified care topics: preserve card/grid geometry, reduce source nine-card cardinality.",
+    "Community partners and carousel omitted because no verified affiliations.",
+    "Original branded phone screenshot replaced by official native video player, extending band to fit controls.",
+    "Source baked-in patient outcome callout replaced by verified contact invitation.",
+    "Native Varela Round regular400 and Nunito Sans replace source fonts per mandatory UI/UX query.",
+    "44px minimum CTA heights; header90% instead of64% opacity for contrast; measured2px blur retained.",
+    "No recruiting, residency or charity claims: deep cards become factual practical information.",
+    "Illustrative photo crop removes face next to practitioner name. No reference or research-only media are deployed."
+  ]
 }
