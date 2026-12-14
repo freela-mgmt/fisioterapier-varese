@@ -1,0 +1,2126 @@
+{
+  "schema_version": 1,
+  "id": "foothills-physical-therapy",
+  "library_path": "catalog/art-directions/foothills-physical-therapy.json",
+  "library_sha256": "a39974d3483aca8d6ef25609690d0e766db6c87a486a01ac20dd27ad5567c815",
+  "referenceCatalogId": "ref-b071f3f79ac2",
+  "source": "catalog",
+  "snapshot": {
+    "schema_version": 1,
+    "id": "foothills-physical-therapy",
+    "name": "Foothills Physical Therapy homepage",
+    "status": "ready",
+    "created_on": "2026-12-14",
+    "references": [
+      {
+        "type": "website",
+        "url": "https://foothillspt.com/",
+        "canonical_url": "https://foothillspt.com/",
+        "curation_url": "https://www.awwwards.com/sites/foothills-physical-therapy",
+        "evidence_path": "catalog/art-directions/references/foothills-physical-therapy/engineering/evidence/desktop-full.png",
+        "sha256": "9e64c86192add35407c32b2b09eaaf8b6cf3945a6b70bfcf78bf68722e6ff8ba",
+        "authorship": "BeZe Creative, as credited in original footer",
+        "method": "Live public browser DOM, two viewport scroll captures, native Web Animations and public CSS/config inspection",
+        "limitations": "Homepage/shared header/footer only; other routes and appointment submission not fully analyzed."
+      }
+    ],
+    "engineering": "catalog/art-directions/references/foothills-physical-therapy/engineering/blueprint.json",
+    "observed_visuals": "Static rounded translucent pill header over full-bleed clinical photography; alternating photo bands and white sections; bottom-aligned card panels, four portrait location cards, three outlined review panels, narrative split,3×3 services,60/40 social band and oversized cropped brand footer.",
+    "art_direction_prompt": "Reproduce measured container proportions, responsive stack, crop requirements and evidenced mobile drawer. Different authorized media and verified business content only. UI/UX Pro Max supplies colors and typography. Trace all factual cardinality/accessibility changes.",
+    "global_rules": [
+      "Full-bleed photographic hero with left text and static pill header overlay",
+      "Three introductory photo cards and bottom translucent information panels",
+      "Alternating full-width photographic bands and white sections",
+      "Four portrait card layout in the location/contact band",
+      "Three outlined perspective cards on a photographic gradient",
+      "Half-image/half-text narrative band",
+      "Three-column service-card layout",
+      "Constrained60/40 social band",
+      "Three-column concluding information cards",
+      "Cropped oversized brand slot and compact footer links",
+      "Right90vw mobile drawer,300ms translate/opacity entry"
+    ],
+    "section_rules": {
+      "hero": {
+        "root_node_ids": {
+          "desktop": "desktop-node-163",
+          "mobile": "mobile-node-163"
+        },
+        "composition": "Full-bleed photograph, overlay and left copy"
+      },
+      "introduction": {
+        "root_node_ids": {
+          "desktop": "desktop-node-181",
+          "mobile": "mobile-node-181"
+        },
+        "composition": "Introductory heading and three photo cards"
+      },
+      "mission": {
+        "root_node_ids": {
+          "desktop": "desktop-node-236",
+          "mobile": "mobile-node-236"
+        },
+        "composition": "Full-bleed mission photograph and left gradient"
+      },
+      "locations": {
+        "root_node_ids": {
+          "desktop": "desktop-node-247",
+          "mobile": "mobile-node-247"
+        },
+        "composition": "Four portrait location cards followed by heading and CTA"
+      },
+      "reviews": {
+        "root_node_ids": {
+          "desktop": "desktop-node-367",
+          "mobile": "mobile-node-367"
+        },
+        "composition": "Photographic background, heading/rating and three outlined review cards"
+      },
+      "community": {
+        "root_node_ids": {
+          "desktop": "desktop-node-612",
+          "mobile": "mobile-node-612"
+        },
+        "composition": "Half photograph, half text and partner-logo carousel"
+      },
+      "services": {
+        "root_node_ids": {
+          "desktop": "desktop-node-663",
+          "mobile": "mobile-node-651"
+        },
+        "composition": "Background photograph, heading and three-by-three service cards"
+      },
+      "social": {
+        "root_node_ids": {
+          "desktop": "desktop-node-863",
+          "mobile": "mobile-node-851"
+        },
+        "composition": "Constrained60/40 social copy/phone image"
+      },
+      "deeper": {
+        "root_node_ids": {
+          "desktop": "desktop-node-890",
+          "mobile": "mobile-node-878"
+        },
+        "composition": "Background photograph and three outlined opportunity cards"
+      },
+      "footer": {
+        "root_node_ids": {
+          "desktop": "desktop-node-946",
+          "mobile": "mobile-node-934"
+        },
+        "composition": "Oversized cropped logo, wordmark, links and copyright"
+      }
+    },
+    "default_section_rule": "Follow blueprint; do not invent unsupported service, review, partner, team or location claims.",
+    "media_requirements": [
+      {
+        "id": "media-desktop-node-9",
+        "node_id": "desktop-node-9",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646719-1024x173.webp",
+        "intrinsic_dimensions": {
+          "width": 800,
+          "height": 135
+        },
+        "rendered_bbox": {
+          "x": 90,
+          "y": 30,
+          "width": 372,
+          "height": 62.84375
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 372,
+          "height": 63
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 744,
+          "height": 126
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "background-desktop-node-163",
+        "node_id": "desktop-node-163",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/11/Hero-40-scaled.webp",
+        "intrinsic_dimensions": {
+          "width": 2560,
+          "height": 1293
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/b9c4907dccd8.webp",
+        "rendered_bbox": {
+          "x": 0,
+          "y": -12.15625,
+          "width": 1440,
+          "height": 738.578125
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/11/Hero-40-scaled.webp\") no-repeat scroll 50% 0% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 1440,
+          "height": 739
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 2880,
+          "height": 1477
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-191",
+        "node_id": "desktop-node-191",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646612-min.jpg",
+        "intrinsic_dimensions": {
+          "width": 1000,
+          "height": 1244
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/f6fc138dcedd.jpeg",
+        "rendered_bbox": {
+          "x": 72,
+          "y": 1016.796875,
+          "width": 418.671875,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646612-min.jpg\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 419,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 837,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-206",
+        "node_id": "desktop-node-206",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646615-min.jpg",
+        "intrinsic_dimensions": {
+          "width": 1000,
+          "height": 1244
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/43c22f22a018.jpeg",
+        "rendered_bbox": {
+          "x": 510.671875,
+          "y": 1016.796875,
+          "width": 418.65625,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646615-min.jpg\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 419,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 837,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-221",
+        "node_id": "desktop-node-221",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646616-min.jpg",
+        "intrinsic_dimensions": {
+          "width": 1000,
+          "height": 1244
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/ec16f63dc909.jpeg",
+        "rendered_bbox": {
+          "x": 949.328125,
+          "y": 1016.796875,
+          "width": 418.671875,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646616-min.jpg\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 419,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 837,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-236",
+        "node_id": "desktop-node-236",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Hero-5-min-scaled.jpg",
+        "intrinsic_dimensions": {
+          "width": 2560,
+          "height": 1139
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/ee9905831a3b.jpeg",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 1616.796875,
+          "width": 1440,
+          "height": 674.3125
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Hero-5-min-scaled.jpg\") no-repeat scroll 100% 100% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 1440,
+          "height": 674
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 2880,
+          "height": 1349
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-250",
+        "node_id": "desktop-node-250",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646612.webp",
+        "intrinsic_dimensions": {
+          "width": 730,
+          "height": 1000
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/40fed93c45d1.webp",
+        "rendered_bbox": {
+          "x": 72,
+          "y": 2391.109375,
+          "width": 309,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646612.webp\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 309,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 618,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-275",
+        "node_id": "desktop-node-275",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646620.webp",
+        "intrinsic_dimensions": {
+          "width": 730,
+          "height": 1000
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/f7a475819b9e.webp",
+        "rendered_bbox": {
+          "x": 401,
+          "y": 2391.109375,
+          "width": 309,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646620.webp\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 309,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 618,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-300",
+        "node_id": "desktop-node-300",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2026/01/IMG_6243-2-e1768504561676.jpg",
+        "intrinsic_dimensions": {
+          "width": 686,
+          "height": 394
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/eddc269840a2.jpeg",
+        "rendered_bbox": {
+          "x": 730,
+          "y": 2391.109375,
+          "width": 309,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2026/01/IMG_6243-2-e1768504561676.jpg\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 309,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 618,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-325",
+        "node_id": "desktop-node-325",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646621.webp",
+        "intrinsic_dimensions": {
+          "width": 730,
+          "height": 1000
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/c1e8c339a857.webp",
+        "rendered_bbox": {
+          "x": 1059,
+          "y": 2391.109375,
+          "width": 309,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646621.webp\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 309,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 618,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-367",
+        "node_id": "desktop-node-367",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Hero-scaled.webp",
+        "intrinsic_dimensions": {
+          "width": 2560,
+          "height": 1470
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/609ead47ec3b.webp",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 3290.484375,
+          "width": 1440,
+          "height": 985.1875
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Hero-scaled.webp\") no-repeat scroll 50% 0% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 1440,
+          "height": 985
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 2880,
+          "height": 1970
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "media-desktop-node-439",
+        "node_id": "desktop-node-439",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image.webp",
+        "intrinsic_dimensions": {
+          "width": 128,
+          "height": 129
+        },
+        "rendered_bbox": {
+          "x": 94,
+          "y": 4082.453125,
+          "width": 50,
+          "height": 50.34375
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 50,
+          "height": 50
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 100,
+          "height": 101
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-501",
+        "node_id": "desktop-node-501",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-2-1.webp",
+        "intrinsic_dimensions": {
+          "width": 97,
+          "height": 96
+        },
+        "rendered_bbox": {
+          "x": 532.671875,
+          "y": 4082.453125,
+          "width": 50,
+          "height": 49.53125
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 50,
+          "height": 50
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 100,
+          "height": 99
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-563",
+        "node_id": "desktop-node-563",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-4-1.webp",
+        "intrinsic_dimensions": {
+          "width": 96,
+          "height": 96
+        },
+        "rendered_bbox": {
+          "x": 971.328125,
+          "y": 4082.453125,
+          "width": 50,
+          "height": 50
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 50,
+          "height": 50
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 100,
+          "height": 100
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-617",
+        "node_id": "desktop-node-617",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646618-1024x690.webp",
+        "intrinsic_dimensions": {
+          "width": 800,
+          "height": 539
+        },
+        "rendered_bbox": {
+          "x": 82,
+          "y": 4385.671875,
+          "width": 603,
+          "height": 500
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 603,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 1206,
+          "height": 1000
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-631",
+        "node_id": "desktop-node-631",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-7.webp",
+        "intrinsic_dimensions": {
+          "width": 836,
+          "height": 264
+        },
+        "rendered_bbox": {
+          "x": -316.6666259765625,
+          "y": 4777.34375,
+          "width": 174.3125,
+          "height": 55.046875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 55
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 110
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-634",
+        "node_id": "desktop-node-634",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-2.webp",
+        "intrinsic_dimensions": {
+          "width": 836,
+          "height": 264
+        },
+        "rendered_bbox": {
+          "x": -102.3385009765625,
+          "y": 4777.34375,
+          "width": 174.3125,
+          "height": 55.046875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 55
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 110
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-637",
+        "node_id": "desktop-node-637",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-3.webp",
+        "intrinsic_dimensions": {
+          "width": 338,
+          "height": 360
+        },
+        "rendered_bbox": {
+          "x": 111.9896240234375,
+          "y": 4712.03125,
+          "width": 174.3125,
+          "height": 185.671875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 186
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 371
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-640",
+        "node_id": "desktop-node-640",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-4.webp",
+        "intrinsic_dimensions": {
+          "width": 466,
+          "height": 360
+        },
+        "rendered_bbox": {
+          "x": 326.3177490234375,
+          "y": 4737.53125,
+          "width": 174.3125,
+          "height": 134.671875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 135
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 269
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-643",
+        "node_id": "desktop-node-643",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-1.webp",
+        "intrinsic_dimensions": {
+          "width": 604,
+          "height": 312
+        },
+        "rendered_bbox": {
+          "x": 540.6458740234375,
+          "y": 4759.84375,
+          "width": 174.3125,
+          "height": 90.046875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 90
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 180
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-646",
+        "node_id": "desktop-node-646",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-7.webp",
+        "intrinsic_dimensions": {
+          "width": 836,
+          "height": 264
+        },
+        "rendered_bbox": {
+          "x": 754.9739990234375,
+          "y": 4777.34375,
+          "width": 174.3125,
+          "height": 55.046875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 55
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 110
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-649",
+        "node_id": "desktop-node-649",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-2.webp",
+        "intrinsic_dimensions": {
+          "width": 836,
+          "height": 264
+        },
+        "rendered_bbox": {
+          "x": 969.3021240234375,
+          "y": 4777.34375,
+          "width": 174.3125,
+          "height": 55.046875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 55
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 110
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-652",
+        "node_id": "desktop-node-652",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-3.webp",
+        "intrinsic_dimensions": {
+          "width": 338,
+          "height": 360
+        },
+        "rendered_bbox": {
+          "x": 1183.6302490234375,
+          "y": 4712.03125,
+          "width": 174.3125,
+          "height": 185.671875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 186
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 371
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-655",
+        "node_id": "desktop-node-655",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-4.webp",
+        "intrinsic_dimensions": {
+          "width": 466,
+          "height": 360
+        },
+        "rendered_bbox": {
+          "x": 1397.9583740234375,
+          "y": 4737.53125,
+          "width": 174.3125,
+          "height": 134.671875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 135
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 269
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-658",
+        "node_id": "desktop-node-658",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-1.webp",
+        "intrinsic_dimensions": {
+          "width": 604,
+          "height": 312
+        },
+        "rendered_bbox": {
+          "x": 1612.2864990234375,
+          "y": 4759.84375,
+          "width": 174.3125,
+          "height": 90.046875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 90
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 180
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-desktop-node-661",
+        "node_id": "desktop-node-661",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-7.webp",
+        "intrinsic_dimensions": {
+          "width": 836,
+          "height": 264
+        },
+        "rendered_bbox": {
+          "x": 1826.6146240234375,
+          "y": 4777.34375,
+          "width": 174.3125,
+          "height": 55.046875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 174,
+          "height": 55
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 349,
+          "height": 110
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "background-desktop-node-663",
+        "node_id": "desktop-node-663",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Hero-1-scaled.webp",
+        "intrinsic_dimensions": null,
+        "local_evidence": null,
+        "rendered_bbox": {
+          "x": 0,
+          "y": 5014.703125,
+          "width": 1440,
+          "height": 1250.578125
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Hero-1-scaled.webp\") no-repeat scroll 50% 0% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 1440,
+          "height": 1251
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 2880,
+          "height": 2501
+        },
+        "resolution_limit": "Source fetch incomplete; visual crop/geometry still observed. Do not invent intrinsic dimensions.",
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-815",
+        "node_id": "desktop-node-815",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2025/01/26.jpg",
+        "intrinsic_dimensions": {
+          "width": 900,
+          "height": 1200
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/ab5ff1b65fd4.jpeg",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 6675,
+          "width": 0,
+          "height": 0
+        },
+        "background_style": "rgba(255, 255, 255, 0) url(\"https://foothillspt.com/wp-content/uploads/2025/01/26.jpg\") no-repeat scroll 50% 100% / cover padding-box border-box",
+        "default_visibility": "hidden",
+        "minimum_pixels_at_dpr1": {
+          "width": 0,
+          "height": 0
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 0,
+          "height": 0
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-829",
+        "node_id": "desktop-node-829",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2026/03/Website-Headshots.png",
+        "intrinsic_dimensions": {
+          "width": 900,
+          "height": 1200
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/2fa2bf09ec4b.png",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 6675,
+          "width": 0,
+          "height": 0
+        },
+        "background_style": "rgba(255, 255, 255, 0) url(\"https://foothillspt.com/wp-content/uploads/2026/03/Website-Headshots.png\") no-repeat scroll 50% 100% / cover padding-box border-box",
+        "default_visibility": "hidden",
+        "minimum_pixels_at_dpr1": {
+          "width": 0,
+          "height": 0
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 0,
+          "height": 0
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-843",
+        "node_id": "desktop-node-843",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2025/09/Website-Headshots.png",
+        "intrinsic_dimensions": {
+          "width": 900,
+          "height": 1200
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/824a77d186a9.png",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 6675,
+          "width": 0,
+          "height": 0
+        },
+        "background_style": "rgba(255, 255, 255, 0) url(\"https://foothillspt.com/wp-content/uploads/2025/09/Website-Headshots.png\") no-repeat scroll 50% 100% / cover padding-box border-box",
+        "default_visibility": "hidden",
+        "minimum_pixels_at_dpr1": {
+          "width": 0,
+          "height": 0
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 0,
+          "height": 0
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "media-desktop-node-889",
+        "node_id": "desktop-node-889",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646637.webp",
+        "intrinsic_dimensions": {
+          "width": 800,
+          "height": 876
+        },
+        "rendered_bbox": {
+          "x": 820,
+          "y": 6285.28125,
+          "width": 400,
+          "height": 438.453125
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 400,
+          "height": 438
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 800,
+          "height": 877
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "background-desktop-node-890",
+        "node_id": "desktop-node-890",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Hero-29-scaled.webp",
+        "intrinsic_dimensions": {
+          "width": 2560,
+          "height": 1166
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/d9e8ade52131.webp",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 6723.734375,
+          "width": 1440,
+          "height": 681.984375
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Hero-29-scaled.webp\") no-repeat scroll 50% 0% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 1440,
+          "height": 682
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 2880,
+          "height": 1364
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-desktop-node-946",
+        "node_id": "desktop-node-946",
+        "viewport": "desktop",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/FPT-Logo-Only-2.png",
+        "intrinsic_dimensions": {
+          "width": 726,
+          "height": 630
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/e666b7bd6ae3.png",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 7405.71875,
+          "width": 1440,
+          "height": 269.609375
+        },
+        "background_style": "rgb(94, 60, 118) url(\"https://foothillspt.com/wp-content/uploads/2024/10/FPT-Logo-Only-2.png\") no-repeat scroll 0% 50% / 25% auto padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 1440,
+          "height": 270
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 2880,
+          "height": 539
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "media-desktop-node-951",
+        "node_id": "desktop-node-951",
+        "viewport": "desktop",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Layer_1-23-1024x183.png",
+        "intrinsic_dimensions": {
+          "width": 800,
+          "height": 142
+        },
+        "rendered_bbox": {
+          "x": 398.796875,
+          "y": 7495.71875,
+          "width": 315.859375,
+          "height": 56.4375
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 316,
+          "height": 56
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 632,
+          "height": 113
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+      },
+      {
+        "id": "media-mobile-node-9",
+        "node_id": "mobile-node-9",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646719-768x130.webp",
+        "intrinsic_dimensions": {
+          "width": 390,
+          "height": 66
+        },
+        "rendered_bbox": {
+          "x": 20,
+          "y": 22.21875,
+          "width": 210,
+          "height": 35.546875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 210,
+          "height": 36
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 420,
+          "height": 71
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "background-mobile-node-163",
+        "node_id": "mobile-node-163",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/11/Hero-40-scaled.webp",
+        "intrinsic_dimensions": {
+          "width": 2560,
+          "height": 1293
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/b9c4907dccd8.webp",
+        "rendered_bbox": {
+          "x": 0,
+          "y": -30,
+          "width": 390,
+          "height": 699.78125
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/11/Hero-40-scaled.webp\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 390,
+          "height": 700
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 780,
+          "height": 1400
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-191",
+        "node_id": "mobile-node-191",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646612-min.jpg",
+        "intrinsic_dimensions": {
+          "width": 1000,
+          "height": 1244
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/f6fc138dcedd.jpeg",
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 1019.359375,
+          "width": 351,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646612-min.jpg\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-206",
+        "node_id": "mobile-node-206",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646615-min.jpg",
+        "intrinsic_dimensions": {
+          "width": 1000,
+          "height": 1244
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/43c22f22a018.jpeg",
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 1539.359375,
+          "width": 351,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646615-min.jpg\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-221",
+        "node_id": "mobile-node-221",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646616-min.jpg",
+        "intrinsic_dimensions": {
+          "width": 1000,
+          "height": 1244
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/ec16f63dc909.jpeg",
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 2059.359375,
+          "width": 351,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646616-min.jpg\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-236",
+        "node_id": "mobile-node-236",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Hero-5-min-scaled.jpg",
+        "intrinsic_dimensions": {
+          "width": 2560,
+          "height": 1139
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/ee9905831a3b.jpeg",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 2659.359375,
+          "width": 390,
+          "height": 811.9375
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Hero-5-min-scaled.jpg\") no-repeat scroll 100% 100% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 390,
+          "height": 812
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 780,
+          "height": 1624
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-250",
+        "node_id": "mobile-node-250",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646612.webp",
+        "intrinsic_dimensions": {
+          "width": 730,
+          "height": 1000
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/40fed93c45d1.webp",
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 3571.296875,
+          "width": 351,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646612.webp\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-275",
+        "node_id": "mobile-node-275",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646620.webp",
+        "intrinsic_dimensions": {
+          "width": 730,
+          "height": 1000
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/f7a475819b9e.webp",
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 4091.296875,
+          "width": 351,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646620.webp\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-300",
+        "node_id": "mobile-node-300",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2026/01/IMG_6243-2-e1768504561676.jpg",
+        "intrinsic_dimensions": {
+          "width": 686,
+          "height": 394
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/eddc269840a2.jpeg",
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 4611.296875,
+          "width": 351,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2026/01/IMG_6243-2-e1768504561676.jpg\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-325",
+        "node_id": "mobile-node-325",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646621.webp",
+        "intrinsic_dimensions": {
+          "width": 730,
+          "height": 1000
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/c1e8c339a857.webp",
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 5131.296875,
+          "width": 351,
+          "height": 500
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646621.webp\") no-repeat scroll 50% 50% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 500
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 1000
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-367",
+        "node_id": "mobile-node-367",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Hero-scaled.webp",
+        "intrinsic_dimensions": {
+          "width": 2560,
+          "height": 1470
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/609ead47ec3b.webp",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 6061.078125,
+          "width": 390,
+          "height": 2417.203125
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Hero-scaled.webp\") no-repeat scroll 50% 0% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 390,
+          "height": 2417
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 780,
+          "height": 4834
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "media-mobile-node-439",
+        "node_id": "mobile-node-439",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image.webp",
+        "intrinsic_dimensions": {
+          "width": 128,
+          "height": 129
+        },
+        "rendered_bbox": {
+          "x": 41.5,
+          "y": 7012.84375,
+          "width": 50,
+          "height": 50.34375
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 50,
+          "height": 50
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 100,
+          "height": 101
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-501",
+        "node_id": "mobile-node-501",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-2-1.webp",
+        "intrinsic_dimensions": {
+          "width": 97,
+          "height": 96
+        },
+        "rendered_bbox": {
+          "x": 41.5,
+          "y": 7635.96875,
+          "width": 50,
+          "height": 49.53125
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 50,
+          "height": 50
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 100,
+          "height": 99
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-563",
+        "node_id": "mobile-node-563",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-4-1.webp",
+        "intrinsic_dimensions": {
+          "width": 96,
+          "height": 96
+        },
+        "rendered_bbox": {
+          "x": 41.5,
+          "y": 8258.28125,
+          "width": 50,
+          "height": 50
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 50,
+          "height": 50
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 100,
+          "height": 100
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-617",
+        "node_id": "mobile-node-617",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646618-768x517.webp",
+        "intrinsic_dimensions": {
+          "width": 390,
+          "height": 262
+        },
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 8578.28125,
+          "width": 351,
+          "height": 300
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 300
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 600
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-631",
+        "node_id": "mobile-node-631",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-3.webp",
+        "intrinsic_dimensions": {
+          "width": 338,
+          "height": 360
+        },
+        "rendered_bbox": {
+          "x": -1564.0186767578125,
+          "y": 9245.453125,
+          "width": 330.984375,
+          "height": 352.53125
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 331,
+          "height": 353
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 662,
+          "height": 705
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-634",
+        "node_id": "mobile-node-634",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-4.webp",
+        "intrinsic_dimensions": {
+          "width": 466,
+          "height": 360
+        },
+        "rendered_bbox": {
+          "x": -1193.0186767578125,
+          "y": 9293.859375,
+          "width": 330.984375,
+          "height": 255.703125
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 331,
+          "height": 256
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 662,
+          "height": 511
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-637",
+        "node_id": "mobile-node-637",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-1.webp",
+        "intrinsic_dimensions": {
+          "width": 604,
+          "height": 312
+        },
+        "rendered_bbox": {
+          "x": -822.0030517578125,
+          "y": 9336.234375,
+          "width": 330.96875,
+          "height": 170.96875
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 331,
+          "height": 171
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 662,
+          "height": 342
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-640",
+        "node_id": "mobile-node-640",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-7.webp",
+        "intrinsic_dimensions": {
+          "width": 836,
+          "height": 264
+        },
+        "rendered_bbox": {
+          "x": -451.0030517578125,
+          "y": 9369.453125,
+          "width": 330.953125,
+          "height": 104.515625
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 331,
+          "height": 105
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 662,
+          "height": 209
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-643",
+        "node_id": "mobile-node-643",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-2.webp",
+        "intrinsic_dimensions": {
+          "width": 836,
+          "height": 264
+        },
+        "rendered_bbox": {
+          "x": -80.0030517578125,
+          "y": 9369.453125,
+          "width": 330.953125,
+          "height": 104.515625
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 331,
+          "height": 105
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 662,
+          "height": 209
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-646",
+        "node_id": "mobile-node-646",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-3.webp",
+        "intrinsic_dimensions": {
+          "width": 338,
+          "height": 360
+        },
+        "rendered_bbox": {
+          "x": 290.9813232421875,
+          "y": 9245.453125,
+          "width": 330.984375,
+          "height": 352.53125
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 331,
+          "height": 353
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 662,
+          "height": 705
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "media-mobile-node-649",
+        "node_id": "mobile-node-649",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/image-4.webp",
+        "intrinsic_dimensions": {
+          "width": 466,
+          "height": 360
+        },
+        "rendered_bbox": {
+          "x": 661.9813232421875,
+          "y": 9293.859375,
+          "width": 330.984375,
+          "height": 255.703125
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 331,
+          "height": 256
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 662,
+          "height": 511
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "background-mobile-node-651",
+        "node_id": "mobile-node-651",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Hero-1-scaled.webp",
+        "intrinsic_dimensions": null,
+        "local_evidence": null,
+        "rendered_bbox": {
+          "x": 0,
+          "y": 9713.984375,
+          "width": 390,
+          "height": 2994.15625
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Hero-1-scaled.webp\") no-repeat scroll 50% 0% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 390,
+          "height": 2994
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 780,
+          "height": 5988
+        },
+        "resolution_limit": "Source fetch incomplete; visual crop/geometry still observed. Do not invent intrinsic dimensions.",
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-803",
+        "node_id": "mobile-node-803",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2025/01/26.jpg",
+        "intrinsic_dimensions": {
+          "width": 900,
+          "height": 1200
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/ab5ff1b65fd4.jpeg",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 14377,
+          "width": 0,
+          "height": 0
+        },
+        "background_style": "rgba(255, 255, 255, 0) url(\"https://foothillspt.com/wp-content/uploads/2025/01/26.jpg\") no-repeat scroll 50% 100% / cover padding-box border-box",
+        "default_visibility": "hidden",
+        "minimum_pixels_at_dpr1": {
+          "width": 0,
+          "height": 0
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 0,
+          "height": 0
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-817",
+        "node_id": "mobile-node-817",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2026/03/Website-Headshots.png",
+        "intrinsic_dimensions": {
+          "width": 900,
+          "height": 1200
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/2fa2bf09ec4b.png",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 14377,
+          "width": 0,
+          "height": 0
+        },
+        "background_style": "rgba(255, 255, 255, 0) url(\"https://foothillspt.com/wp-content/uploads/2026/03/Website-Headshots.png\") no-repeat scroll 50% 100% / cover padding-box border-box",
+        "default_visibility": "hidden",
+        "minimum_pixels_at_dpr1": {
+          "width": 0,
+          "height": 0
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 0,
+          "height": 0
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-831",
+        "node_id": "mobile-node-831",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2025/09/Website-Headshots.png",
+        "intrinsic_dimensions": {
+          "width": 900,
+          "height": 1200
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/824a77d186a9.png",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 14377,
+          "width": 0,
+          "height": 0
+        },
+        "background_style": "rgba(255, 255, 255, 0) url(\"https://foothillspt.com/wp-content/uploads/2025/09/Website-Headshots.png\") no-repeat scroll 50% 100% / cover padding-box border-box",
+        "default_visibility": "hidden",
+        "minimum_pixels_at_dpr1": {
+          "width": 0,
+          "height": 0
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 0,
+          "height": 0
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "media-mobile-node-877",
+        "node_id": "mobile-node-877",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Frame-287646637-768x842.webp",
+        "intrinsic_dimensions": {
+          "width": 390,
+          "height": 427
+        },
+        "rendered_bbox": {
+          "x": 19.5,
+          "y": 13023.921875,
+          "width": 351,
+          "height": 384.8125
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 351,
+          "height": 385
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 702,
+          "height": 770
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      },
+      {
+        "id": "background-mobile-node-878",
+        "node_id": "mobile-node-878",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Hero-29-scaled.webp",
+        "intrinsic_dimensions": {
+          "width": 2560,
+          "height": 1166
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/d9e8ade52131.webp",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 13408.734375,
+          "width": 390,
+          "height": 1321.984375
+        },
+        "background_style": "rgba(0, 0, 0, 0) url(\"https://foothillspt.com/wp-content/uploads/2024/10/Hero-29-scaled.webp\") no-repeat scroll 50% 0% / cover padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 390,
+          "height": 1322
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 780,
+          "height": 2644
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "background-mobile-node-934",
+        "node_id": "mobile-node-934",
+        "viewport": "mobile",
+        "type": "background_image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/FPT-Logo-Only-2.png",
+        "intrinsic_dimensions": {
+          "width": 726,
+          "height": 630
+        },
+        "local_evidence": "research/reference-engineering/foothills-pt-20261214/media/e666b7bd6ae3.png",
+        "rendered_bbox": {
+          "x": 0,
+          "y": 14730.71875,
+          "width": 390,
+          "height": 489.859375
+        },
+        "background_style": "rgb(94, 60, 118) url(\"https://foothillspt.com/wp-content/uploads/2024/10/FPT-Logo-Only-2.png\") no-repeat scroll 0% 50% / contain padding-box border-box",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 390,
+          "height": 490
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 780,
+          "height": 980
+        },
+        "resolution_limit": null,
+        "use": "Reference evidence only; new production media must be different"
+      },
+      {
+        "id": "media-mobile-node-939",
+        "node_id": "mobile-node-939",
+        "viewport": "mobile",
+        "type": "image",
+        "source_url": "https://foothillspt.com/wp-content/uploads/2024/10/Layer_1-23-768x137.png",
+        "intrinsic_dimensions": {
+          "width": 390,
+          "height": 69
+        },
+        "rendered_bbox": {
+          "x": 30.5,
+          "y": 14790.71875,
+          "width": 330,
+          "height": 58.859375
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "default_visibility": "visible",
+        "minimum_pixels_at_dpr1": {
+          "width": 330,
+          "height": 59
+        },
+        "recommended_pixels_at_dpr2": {
+          "width": 660,
+          "height": 118
+        },
+        "use": "Reference evidence only; new production media must be different",
+        "evidence_path": "research/reference-engineering/foothills-pt-20261214/mobile-dom.json"
+      }
+    ],
+    "motion_evidence": [
+      {
+        "id": "mobile-drawer-entry",
+        "target_node_ids": [
+          "mobile-open-popup-node-1"
+        ],
+        "effect": "fadeInRight",
+        "mechanism": "CSS animation driven by Elementor popup109 / dialog widget",
+        "attribution": "Elementor Pro popup behavior confirmed by header action URL, loaded frontend/dialog scripts and live popup class",
+        "trigger": "Visible header icon link click",
+        "initial": {
+          "transform": "translate3d(100%,0,0)",
+          "opacity": 0
+        },
+        "final": {
+          "transform": "none",
+          "opacity": 1
+        },
+        "duration_ms": 300,
+        "delay_ms": 0,
+        "easing": "ease per observed keyframe segments (effect timing reports linear)",
+        "observed_web_animations": [
+          {
+            "target": "dialog-widget-content dialog-lightbox-widget-content animated fadeInRight",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 300,
+              "easing": "linear",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "offset": 0,
+                "easing": "ease",
+                "composite": "auto",
+                "transform": "translate3d(100%, 0px, 0px)",
+                "opacity": "0",
+                "computedOffset": 0
+              },
+              {
+                "offset": 1,
+                "easing": "ease",
+                "composite": "auto",
+                "transform": "none",
+                "opacity": "1",
+                "computedOffset": 1
+              }
+            ]
+          }
+        ],
+        "escape_closes": true,
+        "exit_timing": null,
+        "exit_timing_reason": "Escape closure verified, pointer-close timing not independently sampled.",
+        "reduced_motion": "Captured original reduced-motion homepage; drawer reduced behavior not separately sampled. New access fallback must be explicit.",
+        "evidence_paths": [
+          "research/reference-engineering/foothills-pt-20261214/mobile-menu-state.json",
+          "research/reference-engineering/foothills-pt-20261214/evidence/mobile-menu-open.png"
+        ]
+      },
+      {
+        "id": "partner-logo-carousel",
+        "target_selector": ".elementor-element-5180d40",
+        "effect": "Three partner logos in a looping image carousel",
+        "mechanism": "Elementor image-carousel / Swiper8.4.5 loaded; widget settings explicitly enable autoplay",
+        "attribution_quality": "Configured behavior plus matching widget/library; interval not measured from frame timestamps",
+        "autoplay_interval_ms": 5000,
+        "transition_ms": 500,
+        "slides_visible": 3,
+        "repeat": "loop settings/runtime clones observed",
+        "easing": null,
+        "easing_reason": "Not extracted from the live carousel transition",
+        "evidence_paths": [
+          "research/reference-engineering/foothills-pt-20261214/desktop.html",
+          "research/reference-engineering/foothills-pt-20261214/desktop-dom.json"
+        ]
+      }
+    ],
+    "review_criteria": [
+      "Equivalent desktop1440×1000/mobile390×844 defaults, drawer open/closed, hover and reduced motion",
+      "Compare structure, media crops, readability and motion separately; build/audit success is insufficient"
+    ]
+  },
+  "project_adaptations": [
+    "Four branch cards become four contact channels for one confirmed Varese practice.",
+    "Three review cards become attributed professional ideas; no new patient endorsements/stars.",
+    "Unverified partner/charity/recruitment claims and logos are omitted or replaced by verified practitioner/practical information.",
+    "Nine clinical services reduce to four verified topics; retain3-column geometry.",
+    "Native public educational Reel replaces decorative social phone screenshot; increase slot height for usable controls.",
+    "Different licensed illustrative photography; uncleared patient/music files not rehosted."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "source_css_url": "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Varela+Round&display=swap",
+  "font_faces": [
+    {
+      "family": "Nunito Sans",
+      "style": "normal",
+      "weight": "300",
+      "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GiClntA.ttf",
+      "file": "nunito-sans-300-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Nunito Sans",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4G1ilntA.ttf",
+      "file": "nunito-sans-400-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Nunito Sans",
+      "style": "normal",
+      "weight": "500",
+      "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4G5ClntA.ttf",
+      "file": "nunito-sans-500-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Nunito Sans",
+      "style": "normal",
+      "weight": "600",
+      "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GCC5ntA.ttf",
+      "file": "nunito-sans-600-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Nunito Sans",
+      "style": "normal",
+      "weight": "700",
+      "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GMS5ntA.ttf",
+      "file": "nunito-sans-700-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Varela Round",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/varelaround/v21/w8gdH283Tvk__Lua32TysjIvoA.ttf",
+      "file": "varela-round-400-normal.ttf",
+      "unicode_range": null
+    }
+  ],
+  "license": "SIL Open Font License; exact license files saved per family"
+}

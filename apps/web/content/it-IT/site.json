@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "title": "FisioteraPier | Fisioterapia e benessere a Varese",
+    "description": "Scopri FisioteraPier: fisioterapia, riabilitazione ed esercizio terapeutico a Varese. Contatta direttamente lo studio di Pierluigi Dipinto."
+  },
+  "brand": {
+    "name": "FisioteraPier",
+    "tagline": "Fisioterapia & Benessere",
+    "phone": "+393513327445",
+    "phoneLabel": "+39 351 332 7445",
+    "email": "fisioterapier@gmail.com",
+    "address": "Via Rovereto 9, 21100 Varese",
+    "whatsapp": "https://wa.me/393513327445",
+    "instagram": "https://www.instagram.com/fisioterapier/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Via+Rovereto+9+21100+Varese"
+  },
+  "nav": [
+    {
+      "label": "Percorsi",
+      "href": "#percorsi"
+    },
+    {
+      "label": "Il professionista",
+      "href": "#professionista"
+    },
+    {
+      "label": "A Varese",
+      "href": "#contatti"
+    },
+    {
+      "label": "Informazioni",
+      "href": "#informazioni"
+    }
+  ],
+  "hero": {
+    "title": "Fisioterapia a Varese.\nSpazio al movimento.",
+    "text": "Fisioterapia e benessere. Un contatto diretto con lo studio, a Varese.",
+    "action": "Scrivi allo studio"
+  },
+  "intro": {
+    "title": "Fisioterapia, con chiarezza.",
+    "text": "Esperienza nella fisioterapia, attenzione al movimento e un dialogo diretto per conoscere lo studio.",
+    "cards": [
+      {
+        "title": "Esperienza",
+        "text": "Pierluigi Dipinto racconta 18 anni nella fisioterapia nel suo profilo professionale.",
+        "action": "Il professionista",
+        "href": "#professionista",
+        "photo": "31234755"
+      },
+      {
+        "title": "Movimento",
+        "text": "Valutazione, riabilitazione ed esercizio terapeutico: i temi del lavoro raccontato da FisioteraPier.",
+        "action": "Esplora i percorsi",
+        "href": "#percorsi",
+        "photo": "20860624"
+      },
+      {
+        "title": "Contatto diretto",
+        "text": "Una domanda sullo studio? Puoi scrivere direttamente via WhatsApp o e-mail.",
+        "action": "Scrivi un messaggio",
+        "href": "https://wa.me/393513327445",
+        "photo": "5794025"
+      }
+    ]
+  },
+  "mission": {
+    "title": "Comprendere il dolore. Ritrovare il movimento.",
+    "paragraphs": [
+      "Comprendere e gestire il dolore, recuperare il movimento: sono gli obiettivi al centro della presentazione pubblica di FisioteraPier.",
+      "Nei contenuti dello studio, Pierluigi parla di valutazione e ragionamento clinico. Un’occasione per conoscere il suo modo di raccontare la fisioterapia."
+    ],
+    "noteTitle": "Parliamone direttamente",
+    "note": "Per conoscere disponibilità e modalità di un primo incontro, contatta lo studio.",
+    "action": "Contatta FisioteraPier"
+  },
+  "contacts": {
+    "title": "Ci trovi a Varese.",
+    "text": "Uno studio in Via Rovereto 9. Quattro modi per trovare le informazioni e iniziare una conversazione.",
+    "cards": [
+      {
+        "title": "Varese",
+        "label": "Lo studio",
+        "text": "Via Rovereto 9, 21100 Varese",
+        "action": "Apri la mappa",
+        "href": "https://www.google.com/maps/search/?api=1&query=Via+Rovereto+9+21100+Varese",
+        "photo": "20860594"
+      },
+      {
+        "title": "WhatsApp",
+        "label": "Un messaggio diretto",
+        "text": "+39 351 332 7445",
+        "action": "Scrivi allo studio",
+        "href": "https://wa.me/393513327445",
+        "photo": "31234755"
+      },
+      {
+        "title": "E-mail",
+        "label": "Le tue domande",
+        "text": "fisioterapier@gmail.com",
+        "action": "Invia un’e-mail",
+        "href": "mailto:fisioterapier@gmail.com",
+        "photo": "20860579"
+      },
+      {
+        "title": "Instagram",
+        "label": "La voce dello studio",
+        "text": "@fisioterapier",
+        "action": "Visita il profilo",
+        "href": "https://www.instagram.com/fisioterapier/",
+        "photo": "27730435"
+      }
+    ]
+  },
+  "perspectives": {
+    "title": "La fisioterapia, raccontata dallo studio.",
+    "text": "Tre temi dai contenuti pubblici di FisioteraPier. Per conoscere il professionista, con le sue parole.",
+    "cards": [
+      {
+        "title": "Prima, la valutazione",
+        "text": "Valutazione, riabilitazione ed esercizio terapeutico compaiono nel racconto del lavoro quotidiano pubblicato dallo studio.",
+        "source": "Dal profilo professionale · 24 novembre 2026",
+        "href": "https://www.instagram.com/fisioterapier/reel/DgIgUyRRuKc/"
+      },
+      {
+        "title": "Il ragionamento clinico",
+        "text": "Un video educativo del professionista affronta il ragionamento clinico e i segnali a cui prestare attenzione. Puoi guardarlo più avanti in questa pagina.",
+        "source": "Video educativo ufficiale",
+        "href": "#video"
+      },
+      {
+        "title": "Dolore e movimento",
+        "text": "Comprendere e gestire il dolore, recuperare il movimento: è la direzione descritta nella presentazione pubblica di FisioteraPier.",
+        "source": "Presentazione su Instagram",
+        "href": "https://www.instagram.com/fisioterapier/"
+      }
+    ]
+  },
+  "practitioner": {
+    "title": "Pierluigi Dipinto. Fisioterapista.",
+    "paragraphs": [
+      "Il professionista dietro FisioteraPier – Fisioterapia & Benessere, a Varese. Sul suo profilo si presenta con 18 anni di esperienza nella fisioterapia.",
+      "Nei video pubblici alterna divulgazione e momenti di vita professionale. Guarda un contenuto originale qui sotto oppure scrivigli per conoscere lo studio."
+    ],
+    "action": "Conosci lo studio su Instagram"
+  },
+  "care": {
+    "title": "Valutazione, esercizio e benessere.",
+    "text": "I temi professionali presentati da FisioteraPier. Per capire quale percorso può essere pertinente alla tua situazione, confrontati direttamente con il fisioterapista.",
+    "cards": [
+      {
+        "title": "Valutazione",
+        "text": "Il punto di partenza raccontato nei contenuti professionali dello studio.",
+        "action": "Chiedi informazioni"
+      },
+      {
+        "title": "Riabilitazione",
+        "text": "Un ambito del lavoro presentato da FisioteraPier insieme alla valutazione e all’esercizio.",
+        "action": "Parlane con lo studio"
+      },
+      {
+        "title": "Esercizio terapeutico",
+        "text": "Il movimento come parte del percorso, secondo le indicazioni del professionista.",
+        "action": "Scrivi al fisioterapista"
+      },
+      {
+        "title": "Benessere",
+        "text": "Un tema che accompagna la fisioterapia nella presentazione del centro.",
+        "action": "Scopri di più"
+      }
+    ]
+  },
+  "video": {
+    "title": "La voce di FisioteraPier.",
+    "text": "Un video educativo originale dal profilo dello studio: Pierluigi parla di ragionamento clinico e dei segnali da considerare.",
+    "source": "Guarda il video su Instagram",
+    "load": "Carica il video da Instagram",
+    "notice": "Il player si collega a Instagram quando lo apri. Le informazioni del video sono divulgative e non sostituiscono una valutazione personale.",
+    "unload": "Chiudi il player",
+    "frameTitle": "Video educativo ufficiale di FisioteraPier",
+    "url": "https://www.instagram.com/fisioterapier/reel/DgX7pTvxI1D/",
+    "embed": "https://www.instagram.com/p/DgX7pTvxI1D/embed/"
+  },
+  "info": {
+    "title": "Prima di contattarci.",
+    "text": "Le informazioni utili, tutte nello stesso posto.",
+    "cards": [
+      {
+        "title": "Come posso chiedere un appuntamento?",
+        "text": "Scrivi su WhatsApp o via e-mail per conoscere la disponibilità. L’appuntamento viene concordato direttamente con lo studio.",
+        "action": "Apri WhatsApp",
+        "href": "https://wa.me/393513327445"
+      },
+      {
+        "title": "Dove si trova lo studio?",
+        "text": "FisioteraPier è in Via Rovereto 9, 21100 Varese. Apri la mappa per organizzare il tuo percorso.",
+        "action": "Indicazioni stradali",
+        "href": "https://www.google.com/maps/search/?api=1&query=Via+Rovereto+9+21100+Varese"
+      },
+      {
+        "title": "Come conoscere costi e orari?",
+        "text": "Per costi delle prestazioni, orari e modalità del primo incontro, chiedi direttamente allo studio.",
+        "action": "Chiedi via e-mail",
+        "href": "mailto:fisioterapier@gmail.com"
+      }
+    ]
+  },
+  "ui": {
+    "menu": "Apri il menu",
+    "close": "Chiudi il menu",
+    "skip": "Vai al contenuto",
+    "illustrative": "Foto illustrativa",
+    "preview": "Proposta indipendente di sito per FisioteraPier. Le fotografie illustrative non raffigurano lo studio, il professionista o i suoi pazienti.",
+    "credits": "Fotografie: Pexels · Video: profilo Instagram ufficiale FisioteraPier",
+    "contact": "Contatta lo studio",
+    "external": "Instagram",
+    "copyright": "FisioteraPier · Varese",
+    "footerMark": "F",
+    "back": "Torna all’inizio"
+  }
+}

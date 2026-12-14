@@ -1,0 +1,26 @@
+{
+  "title": "FisioteraPier — Project documentation",
+  "description": "T0 static preview, researched from public sources.",
+  "sections": [
+    {
+      "title": "Architecture",
+      "text": "Next.js static export, pnpm/Turbo, ConfigManager, CMS/config ports and factories. JSON CMS provider, locale it-IT. No backend or stored submissions."
+    },
+    {
+      "title": "Design provenance",
+      "text": "Foothills Physical Therapy geometry and verified drawer behavior; mandatory Varela Round/Nunito Sans and teal/orange UI/UX Pro Max tokens. Each content exception is documented in design-assets."
+    },
+    {
+      "title": "Facts and media",
+      "text": "One practice at Via Rovereto 9, Varese. No invented prices, hours, testimonials, partners or branches. Illustrative Pexels photos; official Instagram player loaded only on request. Downloaded research media are not redistributed."
+    },
+    {
+      "title": "Quality defaults",
+      "text": "Build/export, direct browser visual/function/media/motion review and Lighthouse enabled. Automated test suites, lint, coverage and Storybook disabled."
+    },
+    {
+      "title": "Publication",
+      "text": "Independent noindex GitHub Pages preview under freela-mgmt/fisioterapier-varese. Public source excludes private research, contact logs and environment files."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "v2",
+  "name": "Atendimento claro",
+  "strategy": "conversion",
+  "objective": "Reduzir dúvidas práticas e encurtar o caminho até a ação principal.",
+  "suggested_when": "O visitante precisa escolher uma oferta e entrar em contato rapidamente, com pouca informação dispersa.",
+  "main_cta": {
+    "label": "Agendar avaliação",
+    "target": "Vincular a um destino confirmado de agendamento, pedido, catálogo ou contato; nunca inventar uma URL."
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "Hero / abertura",
+      "requirement": "required",
+      "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+      "purpose": "Criar hero de duas áreas para clínica de fisioterapia: à esquerda, oferta clara de avaliação e atendimento fisioterapêutico, informação prática essencial e CTA “Agendar avaliação”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página.",
+      "layout": "split-hero-direct-action",
+      "content_requirements": [
+        "proposta central confirmada",
+        "CTA com destino real",
+        "mídia adequada ao enquadramento e com origem/licença registrada"
+      ],
+      "composition_prompt": "Criar hero de duas áreas para clínica de fisioterapia: à esquerda, oferta clara de avaliação e atendimento fisioterapêutico, informação prática essencial e CTA “Agendar avaliação”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página.",
+      "motion": {
+        "pattern": "button-press",
+        "purpose": "Aplicar feedback de pressão nos botões (scale .",
+        "prompt": "Aplicar feedback de pressão nos botões (scale .97 em 100ms, retorno em 160ms), somente para interação por ponteiro/toque; texto e navegação surgem sem atraso.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+      "implementation_prompt": "Segmento: Clínica de fisioterapia. Seção: Hero / abertura. Criar hero de duas áreas para clínica de fisioterapia: à esquerda, oferta clara de avaliação e atendimento fisioterapêutico, informação prática essencial e CTA “Agendar avaliação”; à direita, fotografia real ou resumo do caminho de atendimento. O visitante deve entender o que a empresa oferece sem assistir vídeo ou rolar a página. Movimento: Aplicar feedback de pressão nos botões (scale .97 em 100ms, retorno em 160ms), somente para interação por ponteiro/toque; texto e navegação surgem sem atraso. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição.",
+      "order": 1,
+      "review_id": "fisioterapia/v2/hero"
+    },
+    {
+      "id": "services",
+      "type": "services",
+      "title": "Serviços",
+      "requirement": "recommended",
+      "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+      "purpose": "Organizar a oferta de clínica de fisioterapia por áreas de atuação e modalidades de atendimento, usando somente categorias confirmadas. Apresentar as opções pela necessidade do visitante, com descrição, escopo e próximo passo por item. Contexto do segmento: avaliação e atendimento fisioterapêutico.",
+      "layout": "need-based-service-list",
+      "content_requirements": [
+        "lista de serviços reais",
+        "descrições e limites do escopo",
+        "canal de consulta/agendamento"
+      ],
+      "composition_prompt": "Organizar a oferta de clínica de fisioterapia por áreas de atuação e modalidades de atendimento, usando somente categorias confirmadas. Apresentar as opções pela necessidade do visitante, com descrição, escopo e próximo passo por item. Contexto do segmento: avaliação e atendimento fisioterapêutico.",
+      "motion": {
+        "pattern": "instant-disclosure",
+        "purpose": "Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura.",
+        "prompt": "Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura. Feedback de botão em até 160ms.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+      "implementation_prompt": "Segmento: Clínica de fisioterapia. Seção: Serviços. Organizar a oferta de clínica de fisioterapia por áreas de atuação e modalidades de atendimento, usando somente categorias confirmadas. Apresentar as opções pela necessidade do visitante, com descrição, escopo e próximo passo por item. Contexto do segmento: avaliação e atendimento fisioterapêutico. Movimento: Tabs/acordeões de consulta respondem imediatamente; não aplicar stagger nos itens a cada abertura. Feedback de botão em até 160ms. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem informações para detalhar categorias: apresentar somente as confirmadas e encaminhar dúvidas ao contato.",
+      "order": 2,
+      "review_id": "fisioterapia/v2/services"
+    },
+    {
+      "id": "process",
+      "type": "process",
+      "title": "Como funciona",
+      "requirement": "recommended",
+      "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+      "purpose": "Explicar o caminho real para agendar avaliação em clínica de fisioterapia: o que informar, como a empresa responde e o próximo passo. Ajustar o número de etapas ao processo real; não prometer confirmação, prazo ou execução automática sem integração.",
+      "layout": "three-step-direct-process",
+      "content_requirements": [
+        "etapas reais de atendimento",
+        "o que o visitante precisa informar",
+        "próximo passo confirmado"
+      ],
+      "composition_prompt": "Explicar o caminho real para agendar avaliação em clínica de fisioterapia: o que informar, como a empresa responde e o próximo passo. Ajustar o número de etapas ao processo real; não prometer confirmação, prazo ou execução automática sem integração.",
+      "motion": {
+        "pattern": "static-process",
+        "purpose": "Manter etapas e prazos estáticos.",
+        "prompt": "Manter etapas e prazos estáticos. Botões podem ter feedback de pressão; não fazer o usuário aguardar uma sequência para acessar contato.",
+        "tools": [
+          "HTML / CSS"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem processo detalhado: mostrar apenas contato e informações necessárias, sem fabricar etapas.",
+      "implementation_prompt": "Segmento: Clínica de fisioterapia. Seção: Como funciona. Explicar o caminho real para agendar avaliação em clínica de fisioterapia: o que informar, como a empresa responde e o próximo passo. Ajustar o número de etapas ao processo real; não prometer confirmação, prazo ou execução automática sem integração. Movimento: Manter etapas e prazos estáticos. Botões podem ter feedback de pressão; não fazer o usuário aguardar uma sequência para acessar contato. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem processo detalhado: mostrar apenas contato e informações necessárias, sem fabricar etapas.",
+      "order": 3,
+      "review_id": "fisioterapia/v2/process"
+    },
+    {
+      "id": "team",
+      "type": "team",
+      "title": "Equipe",
+      "requirement": "conditional",
+      "display_condition": "Exibir somente com os dados e ativos reais indicados nos requisitos.",
+      "purpose": "Apresentar equipe de clínica de fisioterapia em texto factual e retratos/imagens autorizados, relacionados a avaliação e atendimento fisioterapêutico. Dar prioridade a nomes, funções, modo de atendimento e informação que ajude a decidir. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+      "layout": "compact-trust-block",
+      "content_requirements": [
+        "nomes e funções publicados",
+        "retratos autorizados",
+        "qualificações somente se verificadas"
+      ],
+      "composition_prompt": "Apresentar equipe de clínica de fisioterapia em texto factual e retratos/imagens autorizados, relacionados a avaliação e atendimento fisioterapêutico. Dar prioridade a nomes, funções, modo de atendimento e informação que ajude a decidir. Sem inventar história, formação, certificações, anos de atuação ou abordagem.",
+      "motion": {
+        "pattern": "static-information",
+        "purpose": "Manter dados profissionais e informações de atendimento estáticos; nenhum carrossel automático de equipe.",
+        "prompt": "Manter dados profissionais e informações de atendimento estáticos; nenhum carrossel automático de equipe.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+      "implementation_prompt": "Segmento: Clínica de fisioterapia. Seção: Equipe. Apresentar equipe de clínica de fisioterapia em texto factual e retratos/imagens autorizados, relacionados a avaliação e atendimento fisioterapêutico. Dar prioridade a nomes, funções, modo de atendimento e informação que ajude a decidir. Sem inventar história, formação, certificações, anos de atuação ou abordagem. Movimento: Manter dados profissionais e informações de atendimento estáticos; nenhum carrossel automático de equipe. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem história confirmada, usar somente descrição factual da oferta. Quando faltar imagem adequada no briefing, buscar e baixar fotografia pertinente em bancos online como Unsplash, Pexels ou Pixabay, verificando licença, nitidez, resolução, recorte e procedência. Identificar stock como ilustrativo, sem atribuir produto, equipe, sede ou trabalho fictício à empresa. Nunca substituir mídia por desenhos SVG/CSS/canvas, formas geométricas ou ícones. Se uma fonte falhar, tentar outra; somente após esgotar alternativas legítimas registrar a lacuna e adaptar a composição. Não usar retratos de banco como se fossem membros reais da equipe.",
+      "order": 4,
+      "review_id": "fisioterapia/v2/team"
+    },
+    {
+      "id": "location",
+      "type": "location",
+      "title": "Localização",
+      "requirement": "recommended",
+      "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+      "purpose": "Apresentar localização de clínica de fisioterapia com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a avaliação e atendimento fisioterapêutico, sem inventar raio de atendimento, horário, frete ou prazo.",
+      "layout": "map-and-practical-information",
+      "content_requirements": [
+        "endereço correto da unidade",
+        "mapa/rota real",
+        "horários confirmados"
+      ],
+      "composition_prompt": "Apresentar localização de clínica de fisioterapia com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a avaliação e atendimento fisioterapêutico, sem inventar raio de atendimento, horário, frete ou prazo.",
+      "motion": {
+        "pattern": "static-practical-information",
+        "purpose": "Manter mapa, endereço, área e condições estáticos e copiáveis.",
+        "prompt": "Manter mapa, endereço, área e condições estáticos e copiáveis. Animação apenas no feedback de um botão acionado; não deslocar pinos ou números por decoração.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem endereço/região confirmados: não mostrar mapa fictício; disponibilizar canal real para consulta.",
+      "implementation_prompt": "Segmento: Clínica de fisioterapia. Seção: Localização. Apresentar localização de clínica de fisioterapia com dados confirmados. Preferir endereço/região em texto e link de rota; carregar mapa interativo apenas quando útil. Explicar condições relacionadas a avaliação e atendimento fisioterapêutico, sem inventar raio de atendimento, horário, frete ou prazo. Movimento: Manter mapa, endereço, área e condições estáticos e copiáveis. Animação apenas no feedback de um botão acionado; não deslocar pinos ou números por decoração. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem endereço/região confirmados: não mostrar mapa fictício; disponibilizar canal real para consulta.",
+      "order": 5,
+      "review_id": "fisioterapia/v2/location"
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "title": "Perguntas frequentes",
+      "requirement": "recommended",
+      "display_condition": "Usar quando ajudar a decisão; simplificar ou omitir se o briefing não sustentar conteúdo útil.",
+      "purpose": "Responder dúvidas práticas antes de agendar avaliação em clínica de fisioterapia, principalmente sobre áreas de atuação e modalidades de atendimento. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+      "layout": "native-accordion",
+      "content_requirements": [
+        "dúvidas pertinentes",
+        "respostas confirmadas sobre a operação"
+      ],
+      "composition_prompt": "Responder dúvidas práticas antes de agendar avaliação em clínica de fisioterapia, principalmente sobre áreas de atuação e modalidades de atendimento. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta.",
+      "motion": {
+        "pattern": "native-accordion",
+        "purpose": "Usar details/summary acessíveis, com expansão imediata e estado claro.",
+        "prompt": "Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+      "implementation_prompt": "Segmento: Clínica de fisioterapia. Seção: Perguntas frequentes. Responder dúvidas práticas antes de agendar avaliação em clínica de fisioterapia, principalmente sobre áreas de atuação e modalidades de atendimento. Usar perguntas pertinentes e respostas confirmadas. Evitar FAQ de preenchimento; manter condições essenciais também próximas da oferta. Movimento: Usar details/summary acessíveis, com expansão imediata e estado claro. Não animar a ação de teclado nem aplicar movimento de entrada ao conteúdo a cada abertura. Feedback de cor pode ser curto. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem perguntas relevantes ou respostas confiáveis: omitir o bloco.",
+      "order": 6,
+      "review_id": "fisioterapia/v2/faq"
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contato e próximo passo",
+      "requirement": "required",
+      "display_condition": "Manter a função da seção; usar conteúdo factual disponível e registrar lacunas.",
+      "purpose": "Encerrar o percurso de clínica de fisioterapia com o CTA “Agendar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+      "layout": "direct-contact-with-mobile-action",
+      "content_requirements": [
+        "canais comerciais publicados/validados",
+        "endereço e horários quando disponíveis",
+        "destino da ação principal"
+      ],
+      "composition_prompt": "Encerrar o percurso de clínica de fisioterapia com o CTA “Agendar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso.",
+      "motion": {
+        "pattern": "button-feedback-and-sticky-action",
+        "purpose": "No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area.",
+        "prompt": "No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area. Botão com scale .97 em 100ms e retorno em 160ms; sem pulsação infinita.",
+        "tools": [
+          "CSS / HTML nativo"
+        ],
+        "parameters": {
+          "duration_ms": 160,
+          "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "autoplay": false,
+          "loop": false
+        },
+        "mobile": "Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível.",
+        "reduced_motion": "Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade."
+      },
+      "fallback": "Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+      "implementation_prompt": "Segmento: Clínica de fisioterapia. Seção: Contato e próximo passo. Encerrar o percurso de clínica de fisioterapia com o CTA “Agendar avaliação”, canais reais e informação necessária para prosseguir. Usar WhatsApp apenas validado, e-mail publicado ou telefone/agenda reais. Formulário que armazene dados ou envio de mensagens exige integração própria; na prévia, identificar demonstrações e não simular sucesso. Movimento: No celular, permitir ação de contato fixa apenas se ela não cobrir conteúdo, rodapé ou teclado; respeitar safe-area. Botão com scale .97 em 100ms e retorno em 160ms; sem pulsação infinita. Celular: Preservar leitura e alvos de toque; adaptar a coluna ao espaço disponível. Movimento reduzido: Remover deslocamentos; manter conteúdo visível e feedback curto de cor/opacidade. Alternativa: Regra de mídia desta seção: se houver espaço de imagem e o briefing não trouxer arquivo adequado, buscar e baixar imagem pertinente em bancos online como Unsplash, Pexels ou Pixabay. Se esta seção requer vídeo e ele não vier no briefing, buscar e baixar vídeo pertinente em Pexels, Pixabay ou equivalente. Verificar licença, qualidade, recorte e procedência; identificar stock como ilustrativo. Nunca substituir fotos ou vídeos por desenhos SVG/CSS/canvas ou ícones. Tentar outra fonte antes de registrar impossibilidade. Stock não substitui evidência de produto específico, equipe, imóvel ou trabalho real; não inventar fatos. Esta regra não impõe imagem ou vídeo a seções que não os requerem. Alternativa para os dados específicos: Sem canal confirmado: registrar pendência; não inventar destinatário ou formulário funcional.",
+      "order": 7,
+      "review_id": "fisioterapia/v2/contact"
+    }
+  ]
+}
